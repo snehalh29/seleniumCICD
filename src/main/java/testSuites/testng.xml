@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+<listeners>
+<listener class-name="snehalPractice.TestComponents.Listeners"/>
+</listeners>
+  <test thread-count="5" name="standalone">
+    <classes>
+      
+      <class name="snehalPractice.tests.StandAloneTest2"/>
+    </classes>
+   </test>
+     <test thread-count="5" name="errorValidationtest">
+    <classes>
+      <class name="snehalPractice.tests.ErrorValidations"/>
+    </classes>
+   </test>
+</suite> <!-- Suite -->
